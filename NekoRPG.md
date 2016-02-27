@@ -1,7 +1,7 @@
 # NekoRPG : オンラインTRPGサポートシステム
 
 ## これは何？
-どどんとふに代表されるような、TRPGをオンラインで遊ぶためのツール群です。
+どどんとふに代表されるような、TRPGをオンラインで遊ぶためのWebアプリケーションです。
 シンプルなツールの集まりで、チャット、ホワイトボード、キャラクターシートの機能があります。
 
 2013年末からサークル内でのオンラインセッションのために開発、運用されてきました。
@@ -43,6 +43,14 @@ Twitterアカウントでログインできます。
 * [ホワイトボード (http://board.nekometer.info)](http://board.nekometer.info)
 * ~~キャラクターシート~~ (準備中)
 
+## GitHubリポジトリ
+NekoRPGはオープンソースで開発されています。主要なリポジトリは以下のとおりです。
+
+* [チャット (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
+* [ホワイトボード (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
+* [ログイン (http://github.com/ukatama/nekoproxy)](http://github.com/ukatama/nekoproxy)
+* [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg)](http://github.com/ukatama/nekorpg)
+
 ## バグ・要望・Pull Request
 GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 
@@ -53,13 +61,6 @@ GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 
 ## 広報・お問い合わせTwitterアカウント
 [@ukatama_dev](https://twitter.com/ukatama_dev)
-
-## GitHubリポジトリ
-
-* [チャット (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
-* [ホワイトボード (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
-* [ログイン (http://github.com/ukatama/nekoproxy)](http://github.com/ukatama/nekoproxy)
-* [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg)](http://github.com/ukatama/nekorpg)
 
 ## チャットについて
 できること
