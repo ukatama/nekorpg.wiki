@@ -54,6 +54,13 @@ GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 ## 広報・お問い合わせTwitterアカウント
 [@ukatama_dev](https://twitter.com/ukatama_dev)
 
+## GitHubリポジトリ
+
+* [チャット (http://github.com/ukatama/nekochat](http://github.com/ukatama/nekochat)
+* [ホワイトボード (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
+* [ログイン (http://github.com/ukatama/nekoproxy)](http://github.com/ukatama/nekoproxy)
+* [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg)](http://github.com/ukatama/nekorpg)
+
 ## チャットについて
 できること
 * チャットルーム作成・削除
