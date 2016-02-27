@@ -56,7 +56,7 @@ GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 
 ## GitHubリポジトリ
 
-* [チャット (http://github.com/ukatama/nekochat](http://github.com/ukatama/nekochat)
+* [チャット (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
 * [ホワイトボード (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
 * [ログイン (http://github.com/ukatama/nekoproxy)](http://github.com/ukatama/nekoproxy)
 * [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg)](http://github.com/ukatama/nekorpg)
