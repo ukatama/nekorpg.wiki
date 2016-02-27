@@ -76,3 +76,4 @@ GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 
 ## ログアウトについて
 ブラウザのURLバーから直接`http://(ツール名).nekometer.info/logout`を開いてください。
+
