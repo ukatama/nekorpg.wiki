@@ -43,6 +43,12 @@ Twitterアカウントでログインできます。
 * [ホワイトボード (http://board.nekometer.info)](http://board.nekometer.info)
 * ~~キャラクターシート~~ (準備中)
 
+## どどんとふサーバー
+NekoRPGがメンテナンス中であったり、バグで使えない時のためにどどんとふも設置しました。
+利用規約はNekoRPG本体と同様です。
+
+[http://dodontof.nekometer.info/DodontoF](http://dodontof.nekometer.info/DodontoF)
+
 ## GitHubリポジトリ
 NekoRPGはオープンソースで開発されています。主要なリポジトリは以下のとおりです。
 
