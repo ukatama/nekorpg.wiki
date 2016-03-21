@@ -39,31 +39,31 @@ NekoRPGではサーバーに次の情報を保存します。
 ## テストサーバー
 Twitterアカウントでログインできます。
 
-* [チャット (http://chat.nekometer.info)](http://chat.nekometer.info)
-* [ホワイトボード (http://board.nekometer.info)](http://board.nekometer.info)
+* [チャット (https://chat.nekometer.info)](https://chat.nekometer.info)
+* [ホワイトボード (https://board.nekometer.info)](https://board.nekometer.info)
 * ~~キャラクターシート~~ (準備中)
 
 ## どどんとふサーバー
 NekoRPGがメンテナンス中であったり、バグで使えない時のためにどどんとふも設置しました。
 利用規約はNekoRPG本体と同様です。
 
-[http://dodontof.nekometer.info/DodontoF](http://dodontof.nekometer.info/DodontoF)
+[https://dodontof.nekometer.info/DodontoF](https://dodontof.nekometer.info/DodontoF)
 
 ## GitHubリポジトリ
 NekoRPGはオープンソースで開発されています。主要なリポジトリは以下のとおりです。
 
-* [チャット (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
-* [ホワイトボード (http://github.com/ukatama/nekochat)](http://github.com/ukatama/nekochat)
-* [ログイン (http://github.com/ukatama/nekoproxy)](http://github.com/ukatama/nekoproxy)
-* [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg)](http://github.com/ukatama/nekorpg)
+* [チャット (https://github.com/ukatama/nekochat)](https://github.com/ukatama/nekochat)
+* [ホワイトボード (https://github.com/ukatama/nekochat)](https://github.com/ukatama/nekochat)
+* [ログイン (https://github.com/ukatama/nekoproxy)](https://github.com/ukatama/nekoproxy)
+* [NekoRPG全体・その他 (https://github.com/ukatama/nekorpg)](https://github.com/ukatama/nekorpg)
 
 ## バグ・要望・Pull Request
 GitHubの各リポジトリでIssue/Pull Requestを作ってください。
 
-* [チャット (http://github.com/ukatama/nekochat/issues/new)](http://github.com/ukatama/nekochat/issues/new)
-* [ホワイトボード (http://github.com/ukatama/nekochat/issues/new)](http://github.com/ukatama/nekochat/issues/new)
-* [ログイン (http://github.com/ukatama/nekoproxy/issues/new)](http://github.com/ukatama/nekoproxy/issues/new)
-* [NekoRPG全体・その他 (http://github.com/ukatama/nekorpg/issues/new)](http://github.com/ukatama/nekorpg/issues/new)
+* [チャット (https://github.com/ukatama/nekochat/issues/new)](https://github.com/ukatama/nekochat/issues/new)
+* [ホワイトボード (https://github.com/ukatama/nekochat/issues/new)](https://github.com/ukatama/nekochat/issues/new)
+* [ログイン (https://github.com/ukatama/nekoproxy/issues/new)](https://github.com/ukatama/nekoproxy/issues/new)
+* [NekoRPG全体・その他 (https://github.com/ukatama/nekorpg/issues/new)](https://github.com/ukatama/nekorpg/issues/new)
 
 ## 広報・お問い合わせTwitterアカウント
 [@ukatama_dev](https://twitter.com/ukatama_dev)
